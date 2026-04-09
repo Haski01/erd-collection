@@ -1,5 +1,8 @@
 # Comic-Con India – Multi-Zone Event Parking Management System (ER Diagram)
 
+## ER Diagram
+<img width="3456" height="1633" alt="parking-system-erd" src="https://github.com/user-attachments/assets/00e22106-0428-4854-82f5-25d75777d671" />
+
 ## 📌 Project Overview
 
 This project focuses on **designing a database using an Entity-Relationship (ER) Diagram** for a **large-scale event parking system** such as **Comic-Con India**, where thousands of visitors arrive across multiple days using different types of vehicles.
