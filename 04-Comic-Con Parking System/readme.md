@@ -1,7 +1,7 @@
 # Comic-Con India – Multi-Zone Event Parking Management System (ER Diagram)
 
 ## ER Diagram
-<img width="3456" height="1633" alt="parking-system-erd" src="https://github.com/user-attachments/assets/00e22106-0428-4854-82f5-25d75777d671" />
+<img width="2493" height="1351" alt="parking-system-erd" src="https://github.com/user-attachments/assets/912334af-e39c-41eb-a61a-ec5b227f9754" />
 
 ## 📌 Project Overview
 
