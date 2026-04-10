@@ -16,6 +16,9 @@ The design supports **high traffic**, **real-time operations**, and **historical
 
 ---
 
+## ERD
+![alt text](smart-elevator-control-system-erd.png)
+
 ## 🎯 System Goals
 The database design answers critical operational and analytical questions such as:
 - How many buildings and elevators are connected?
